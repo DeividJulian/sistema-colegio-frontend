@@ -1,0 +1,39 @@
+import { Routes } from '@angular/router';
+import { LoginComponent } from './features/login/login.component';
+import { DashboardComponent } from './features/dashboard/dashboard.component';
+import { GradosListComponent } from './features/grados/grados-list.component';
+import { GradoFormComponent } from './features/grados/grado-form.component';
+import { MateriasListComponent } from './features/materias/materias-list.component';
+import { MateriaFormComponent } from './features/materias/materia-form.component';
+import { DocentesListComponent } from './features/docentes/docentes-list.component';
+import { DocenteFormComponent } from './features/docentes/docente-form.component';
+import { EstudiantesListComponent } from './features/estudiantes/estudiantes-list.component';
+import { EstudianteFormComponent } from './features/estudiantes/estudiante-form.component';
+import { ActividadesListComponent } from './features/actividades/actividades-list.component';
+import { ActividadFormComponent } from './features/actividades/actividad-form.component';
+import { AsignacionesListComponent } from './features/asignaciones/asignaciones-list.component';
+import { AsignacionFormComponent } from './features/asignaciones/asignacion-form.component';
+
+export const routes: Routes = [
+  { path: 'login', component: LoginComponent },
+  { path: '', component: DashboardComponent },
+  { path: 'grados', component: GradosListComponent },
+  { path: 'grados/nuevo', component: GradoFormComponent },
+  { path: 'grados/editar/:id', component: GradoFormComponent },
+  { path: 'materias', component: MateriasListComponent },
+  { path: 'materias/nuevo', component: MateriaFormComponent },
+  { path: 'materias/editar/:id', component: MateriaFormComponent },
+  { path: 'docentes', component: DocentesListComponent },
+  { path: 'docentes/nuevo', component: DocenteFormComponent },
+  { path: 'docentes/editar/:id', component: DocenteFormComponent },
+  { path: 'estudiantes', component: EstudiantesListComponent },
+  { path: 'estudiantes/nuevo', component: EstudianteFormComponent },
+  { path: 'estudiantes/editar/:id', component: EstudianteFormComponent },
+  { path: 'actividades', component: ActividadesListComponent },
+  { path: 'actividades/nuevo', component: ActividadFormComponent },
+  { path: 'actividades/editar/:id', component: ActividadFormComponent },
+  { path: 'asignaciones', component: AsignacionesListComponent },
+  { path: 'asignaciones/nuevo', component: AsignacionFormComponent },
+  { path: 'asignaciones/editar/:id', component: AsignacionFormComponent },
+  { path: '**', redirectTo: '' }
+];
